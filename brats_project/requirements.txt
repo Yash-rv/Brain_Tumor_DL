@@ -1,0 +1,9 @@
+nibabel
+numpy
+torch
+torchvision
+matplotlib
+scikit-learn
+seaborn
+pydensecrf
+pypdf

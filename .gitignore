@@ -1,0 +1,6 @@
+.venv/
+DataSet/
+__pycache__/
+*.pyc
+.vscode/
+brats_project/checkpoints/*.pth
